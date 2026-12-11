@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.shapefs/shape",
-  "title": "Shape",
-  "description": "Find, read, save and organize files in your Shape workspace, with revocable OAuth access.",
-  "version": "1.0.0",
-  "websiteUrl": "https://shapefs.com/connect",
+  "title": "Shape FS",
+  "description": "Shared file system for people and AI agents: search, read, save, organize with tags & Fields, and publish assets to a CDN over OAuth 2.0.",
+  "version": "1.1.0",
+  "websiteUrl": "https://shapefs.com/mcp",
   "repository": {
     "url": "https://github.com/shapefs/shape-plugin",
     "source": "github"

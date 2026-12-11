@@ -6,7 +6,7 @@ This package connects to Shape's hosted MCP server at **https://shapefs.app/mcp*
 
 ## Before connecting
 
-You need a Shape account and workspace. Account access and plan limits apply. See [Shape](https://shapefs.com), [pricing](https://shapefs.com/pricing) and [setup instructions](https://shapefs.com/connect). Your AI client's plan and organization settings can also restrict plugins or custom MCP servers.
+You need a Shape account and workspace — Shape includes a **15 GB Free Forever** plan (no credit card required; 5,000 agent requests/mo, 500 image previews/mo, 10 live CDN links) and Pay-per-TB paid storage. See [Shape](https://shapefs.com), [MCP docs](https://shapefs.com/mcp), [API docs](https://shapefs.com/api), [CLI docs](https://shapefs.com/cli), [OpenAPI 3.1](https://shapefs.com/openapi.json), [pricing](https://shapefs.com/pricing), and [setup instructions](https://shapefs.com/connect). Your AI client's plan and organization settings can also restrict plugins or custom MCP servers.
 
 ## Connect
 
@@ -25,10 +25,11 @@ Ask “List the folders in my Shape workspace” to confirm the connection. Inst
 
 | Capability | Allows |
 | --- | --- |
-| Read | Browse and search folders, inspect files, read text and versions, download originals |
-| Contribute | Create folders, write and edit text, upload files, restore versions |
-| Organize | Rename, move and tag files and folders |
-| Trash | List recoverable Trash, move entries into it and restore them |
+| Read | Browse and search folders (by name, content, tag, or Field), inspect files, view contact sheets, run saved views, list changes, read text/PDF/Office extracts, and download originals |
+| Contribute | Create folders, write/edit/append text, upload files, copy files or folders, and restore versions |
+| Organize | Rename, move, tag, define/set custom Fields, and batch-organize up to 100 entries |
+| Trash | List recoverable Trash, move entries into it, and restore them |
+| Publish | *(Owner-only, off by default)* Publish an image (or streamed video where enabled) to Shape's CDN and unpublish it again (up to 10 live links on Free, unlimited on paid plans) |
 
 Each connection has access to one workspace, limited by your membership and approved capabilities. Revoke or review connections in Shape → Connect. A file or folder link identifies an entry; it grants no access by itself. Tools that need a missing capability return a request for the person to approve; they do not act first.
 
@@ -51,7 +52,7 @@ If a connection fails, check account access, the workspace's plan, your client's
 
 ## Support and privacy
 
-[Setup](https://shapefs.com/connect) · [Support](https://shapefs.com/support) · [Privacy](https://shapefs.com/privacy) · [Terms](https://shapefs.com/terms)
+[MCP docs](https://shapefs.com/mcp) · [API docs](https://shapefs.com/api) · [CLI](https://shapefs.com/cli) · [Setup](https://shapefs.com/connect) · [Support](https://shapefs.com/support) · [Privacy](https://shapefs.com/privacy) · [Terms](https://shapefs.com/terms)
 
 Publisher: **Work In Progress LLC, doing business as Shape FS**. Contact **support@shapefs.com**. Shape processes stored files for search and tags as described in its privacy policy. Information returned to an AI client is also handled under that client's terms and privacy policy.
 
