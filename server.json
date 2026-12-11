@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.shapefs/shape",
   "title": "Shape FS",
-  "description": "Shared file system for people and AI agents: search, read, save, organize with tags & Fields, and publish assets to a CDN over OAuth 2.0.",
+  "description": "Shared file system for people and AI agents: search, read, save, organize, and publish CDN links.",
   "version": "1.1.0",
   "websiteUrl": "https://shapefs.com/mcp",
   "repository": {
@@ -13,7 +13,9 @@
     {
       "src": "https://raw.githubusercontent.com/shapefs/shape-plugin/main/assets/icon.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
